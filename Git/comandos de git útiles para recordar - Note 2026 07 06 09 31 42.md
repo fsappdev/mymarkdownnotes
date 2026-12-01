@@ -20,14 +20,10 @@ Esto lista solo los nombres de los archivos que cambiaron entre tu rama local y 
   - git diff --stat
   - git log --oneline --graph --decorate
   - gitk
-     
-     
-     
-     
-     
-     
-     
-     
-     
+- para instalar dependencias del repo de expedientes que no se dejan instalar: 
+  - *npm ci --include=dev --legacy-peer-deps*
+
+  
+
 
  
