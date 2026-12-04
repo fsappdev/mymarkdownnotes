@@ -3,3 +3,5 @@
 Actualmente estoy procesando el archivo(frontend notificaciones): src>componentes>auxs>uploadFile>UploadFiles.js
 
  
+
+refactorizando la funcion: getNombresDeOrganismosPorDelegado
