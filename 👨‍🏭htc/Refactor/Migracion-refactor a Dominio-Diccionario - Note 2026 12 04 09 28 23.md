@@ -1,0 +1,5 @@
+# Migracion/refactor a Dominio/Diccionario - Note 2026 12 04 09 28 23
+
+/reportesresponsablesactivos => ✅
+
+/reportesddjjnotifs =>
