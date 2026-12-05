@@ -4,4 +4,4 @@
 
 /reportesddjjnotifs =>✅
 
-/notificadoresvalidarddjj=>
+/notificadoresvalidarddjj=> QUE ES REALIDAD ES Listaddjj.js
