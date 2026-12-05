@@ -3,3 +3,5 @@
 /reportesresponsablesactivos => ✅
 
 /reportesddjjnotifs =>✅
+
+/notificadoresvalidarddjj=>
