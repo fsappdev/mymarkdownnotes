@@ -5,3 +5,9 @@
 /reportesddjjnotifs =>✅
 
 /notificadoresvalidarddjj=> QUE ES REALIDAD ES Listaddjj.js
+
+ 
+
+**momentaneamente
+
+/notificacionesdelsitio  func getNotificacionesXSitio
