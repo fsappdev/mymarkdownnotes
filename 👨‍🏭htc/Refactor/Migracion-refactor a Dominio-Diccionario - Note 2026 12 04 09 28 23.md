@@ -6,8 +6,8 @@
 
 /notificadoresvalidarddjj=> QUE ES REALIDAD ES Listaddjj.js
 
- 
-
 **momentaneamente
 
 /notificacionesdelsitio  func getNotificacionesXSitio eliminada ✅
+
+/reportesnotificaciones --> esta página ya no se usa... elminar el componente.🚨
