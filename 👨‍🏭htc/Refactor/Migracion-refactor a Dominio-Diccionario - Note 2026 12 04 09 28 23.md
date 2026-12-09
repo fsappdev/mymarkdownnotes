@@ -11,3 +11,5 @@
 /notificacionesdelsitio  func getNotificacionesXSitio eliminada ✅
 
 /reportesnotificaciones --> esta página ya no se usa... elminar el componente.🚨
+
+componente: ListaNotificaciones -> ya no se usa, marcarlo para elimnar.
