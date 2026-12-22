@@ -13,6 +13,8 @@
 - [ ] hacer una func. que cuando se produzca un fallo active el atom que guarde un log de errores en el navegador y al mismo tiempo emita un mensaje al server/para captar y guardar el error, atenderlo.
 - [ ] Un generador de componentes: usando únicamente el modelo(bd) crear un ABM.
 - [x] Una funcionalidad para un user de tipo admin que permita ver el registro de cambios. Simil [https://antigravity.google/docs/changelog?tab=ide](https://antigravity.google/docs/changelog?tab=ide)
-- [ ]  
+- [ ] visualizar los logs en el FEnd por tipos de logs(tipo dash... tipo lista... etc no lo tengo claro todavía)
+- [ ] crear usuarios por sistema (necesito crearme usuarios para darme de alta como admin).
+- [ ]   
 
  
